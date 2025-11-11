@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --env-file=.env.local src/main.ts",
+    "start": "deno run --allow-net --allow-env src/main.ts"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true
+  }
+}

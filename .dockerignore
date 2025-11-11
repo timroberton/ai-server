@@ -1,0 +1,6 @@
+.env.local
+.git
+.DS_Store
+README.md
+PLAN.md
+CLAUDE.md
